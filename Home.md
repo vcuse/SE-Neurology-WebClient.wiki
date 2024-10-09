@@ -1,5 +1,5 @@
 # SE-Neurology-WebClient
-***This project is a work in progress and any information contained here is subject to change***
+\*\*\*_This project is a work in progress and any information contained here is subject to change_\*\*\*
 
 Welcome to the SE-Neurology-WebClient wiki!
 
