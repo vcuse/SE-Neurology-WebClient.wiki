@@ -11,9 +11,9 @@ Once you have followed the directions in the prerequisites, you can now run the 
 
 ![image](https://github.com/user-attachments/assets/366a4ee3-cec9-4673-a2ef-885065f7c4f6)
 
-4. Next, change the fetch statements. For the first one that has the link `https://videochat-signaling-app.ue.r.appspot.com/key=peerjs/peers`, change it to `http://localhost:9000/key=peerjs/peers`.
-5. In the second fetch, change the link `https://videochat-signaling-app.ue.r.appspot.com/key=peerjs/post` to `http://localhost:9000/key=peerjs/post`.
-6. Now go to `login.js` in the `loginPage` folder. Change all links in the fetch statements (there are two) from `https://videochat-signaling-app.ue.r.appspot.com/key=peerjs/post` to `http://localhost:9000/key=peerjs/post`.
+4. Next, change the fetch statements. For the first one that has the link `https://devbranch-server-dot-videochat-signaling-app.ue.r.appspot.com/key=peerjs/peers`, change it to `http://localhost:9000/key=peerjs/peers`.
+5. In the second fetch, change the link `https://devbranch-server-dot-videochat-signaling-app.ue.r.appspot.com/key=peerjs/post` to `http://localhost:9000/key=peerjs/post`.
+6. Now go to `login.js` in the `loginPage` folder. Change all links in the fetch statements (there are two) from `https://devbranch-server-dot-videochat-signaling-app.ue.r.appspot.com/key=peerjs/post` to `http://localhost:9000/key=peerjs/post`.
 7. Once all of this is done, run the server (learn how to in the repository linked in Prerequisites).
 8. Now, right click on `login.html` in the `loginPage` folder. Click "Open with Live Server".
 
