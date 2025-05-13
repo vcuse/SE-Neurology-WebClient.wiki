@@ -16,7 +16,6 @@ Once you have followed the directions in the prerequisites, you can now run the 
 6. Now go to `login.js` in the `loginPage` folder. Change all links in the fetch statements (there are two) from `https://devbranch-server-dot-videochat-signaling-app.ue.r.appspot.com/key=peerjs/post` to `http://localhost:9000/key=peerjs/post`.
 7. Once all of this is done, run the server (learn how to in the repository linked in Prerequisites).
 8. Run `open -n -a /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --args --user-data-dir="/tmp/chrome_dev_test" --disable-web-security` from any terminal (mac only) 
-<img width="581" alt="image" src="https://github.com/user-attachments/assets/580f11c7-ff87-464e-b4a2-30069075a835" />
 9. A new chrome window with CORS disabled should open. (This is important bc otherwise you won't be able to login)
 10. go to `http://localhost:{your port}/login` from within that chrome window 
 
