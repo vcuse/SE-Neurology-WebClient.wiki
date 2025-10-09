@@ -1,4 +1,5 @@
 In this section, we will talk about the server's codebase and try and give a starting point for development!
+
 **Note:** the branch used for the server is 'beta' and the webclient should also be on the 'beta' branch. 
 
 # Introduction/File Structure
