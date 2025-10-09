@@ -10,9 +10,11 @@ In order to explain how our server works, we will start with the folder structur
 
 If we look at this image, all of our code is contained in the src folder. Let's focus on the index.ts file below. 
 
-<img width="312" height="364" alt="image" src="https://github.com/user-attachments/assets/b631e8d9-9e5a-46af-b8bd-8446693e510f" />
+<img width="128" height="126" alt="image" src="https://github.com/user-attachments/assets/52aa8e37-98d2-4997-a05b-fab86d6a1f03" />
 
 When the server is instantiated (when you start it), the function PeerServer is called, which determines what port the server should use, and whether or not it should use https or http. This function then calls function ExpressPeerServer with the prior options mentioned. This function is shown below. Notice at the end the server calls createInstance() with a list of options. The next section will discuss createInstance()
+
+<img width="312" height="364" alt="image" src="https://github.com/user-attachments/assets/b631e8d9-9e5a-46af-b8bd-8446693e510f" />
 
 <img width="312" height="294" alt="image" src="https://github.com/user-attachments/assets/d24e75d1-3814-4059-8d4a-1341cdb4a28c" />
 
