@@ -1,4 +1,5 @@
 In this section, we will talk about the server's codebase and try and give a starting point for development!
+Note that the branch used for the server is 'beta' and the webclient should also be on the 'beta' branch. 
 
 # Introduction/File Structure
 
@@ -31,5 +32,9 @@ Now, the server needs to set up a few more pieces to enable the clients to video
 
 As you can see, if the server receives this message, it will create a new room and add it to the roomList (to keep track of which rooms are made).
 You can see that there is a callback(room_id), this callback means that we send the room_id back to the client when completed.
+
+# Socket Events/messages and Why They Matter
+As you can see, there are many socket.on() listeners. Why is this the case you may ask? The reason is because in order for videoChat to be completed, we must structurally complete certain tasks on both client side and server side. 
+
 
 
