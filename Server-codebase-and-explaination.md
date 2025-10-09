@@ -21,4 +21,15 @@ CreateInstance() is located inside of instance.ts, this is where our server is c
 
 <img width="350" height="321" alt="image" src="https://github.com/user-attachments/assets/89b10b75-8e8f-4989-8ce8-a4db1cdb5053" />
 
+Now, the server needs to set up a few more pieces to enable the clients to videochat. These pieces are:
+- workers, roomList, and socketEvents.
+- workers: are used to create Routers (think of routers as stoplights, determining which clients can send and receive video and when they can do that)
+- roomList: A map <string, Room> holding a list of rooms. Note that the string key is the socket.room_id associated with that room. That is, each room gets a socket that all clients will connect to.
+- SocketEvents: These are specific request messages that the server is waiting to receive from each client. For example, in the below screenshot, a client uses the socket.io to send a messsage to the server asking to create a room: 
+
+<img width="816" height="349" alt="image" src="https://github.com/user-attachments/assets/be619611-50e3-4a55-836d-28ccb05fdbe8" />
+
+As you can see, if the server receives this message, it will create a new room and add it to the roomList (to keep track of which rooms are made).
+You can see that there is a callback(room_id), this callback means that we send the room_id back to the client when completed.
+
 
